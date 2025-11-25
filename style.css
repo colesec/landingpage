@@ -82,6 +82,7 @@ body{
     align-items: center;
     justify-content: center;
     gap: 40px;
+    flex-wrap: wrap;
 }
 
 .image{
@@ -102,7 +103,7 @@ body{
 }
 
 .quote {
-    padding: 150px 200px;
+    padding: 150px 250px;
     background-color: #E5E7EB;
 }
 
@@ -117,4 +118,47 @@ body{
     color: #1F2937;
     font-weight: 900;
     text-align: right;
+}
+
+.coacontainer{
+    padding: 80px 200px;
+}
+
+.calltoaction{
+    padding: 70px;
+    background-color: #3882F6;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: #F9FAF8;
+}
+
+.coaheader{
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.coatext, .calltoaction button{
+    font-size: 20px;
+    color: #F9FAF8;
+}
+
+.calltoaction button{
+    width: 200px;
+    background-color: #3882F6;
+    border-radius: 15px;
+    border-color: #F9FAF8;
+    border: 2px solid white;
+}
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 150px;
+    background-color: #1F2937;
+    font-size: 18px;
+    color: #E7E5EB;
 }
